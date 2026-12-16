@@ -1,0 +1,11 @@
+AGRICONNECT - how to start (Windows)
+
+1. Extract this zip (right-click > Extract All). You get a folder called "agriconnect".
+2. Open VS Code > File > Open Folder > choose that "agriconnect" folder.
+   (Left panel must show package.json, src, supabase.)
+3. Terminal > New Terminal, then run:   npm install
+4. Open the file ".env" and paste your Supabase Project URL and anon public key. Save.
+5. Run:   npm run dev      and open the link it prints.
+
+Database: the SQL files are in the "supabase" folder. Run 01, 02, 03, 04 (in that order) in the
+Supabase website > SQL Editor. Skip this if you already did it.
